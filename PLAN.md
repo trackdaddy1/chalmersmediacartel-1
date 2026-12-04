@@ -1,6 +1,6 @@
 # Plan
 
-## Done (Nov 10, 2026 redesign, branch `redesign`)
+## Done (Nov 10, 2026 redesign, merged to `main`; live since Nov 11)
 
 - Rebuilt as a five-page site (Home, About, Services, Portfolio, Book) modeled on inthegymhoops.com's structure, in the Chalmers palette
 - Client's new About story and Mission statement added verbatim to `about.html` (and excerpted on Home)
@@ -15,10 +15,10 @@
 - **Press kit PDF** (`docs/ChalmersMedia_PressKit.pdf`): page 2 "Contact Information" is still bracketed placeholders (`[Name / Title]`, `[Email Address]`, `[Phone Number]`, `[Website URL]`), and page 1 has the OLD mission statement. This PDF is what organizers download. Needs a regenerated version.
 - **Insurance wording mismatch**: site says "Liability insurance carried for assignments"; press kit says "Liability insurance available upon request." Pick the true one (with carrier details if carried) and make both match.
 
-## Hosting (confirm with client)
+## Hosting
 
-- Hosted on the client's own Vercel account. Redesign merged to `main` on 2026-11-10, but GitHub showed no sign of a Vercel build (no deployments, statuses, or checks, then or ever). Confirm in his dashboard that the project is connected to `realjwill/chalmersmediacartel`, branch `main`, Root Directory blank. If not, connect it (Settings > Git) or redeploy.
-- `chalmersmediacartel.com` has no DNS. Confirm which domain the client's site actually uses.
+- Resolved 2026-11-11: repo transferred to the client's GitHub (`trackdaddy1/chalmersmediacartel-1`, J-Will has write access) and re-imported into his Vercel. Pushes to `main` now deploy to https://chalmersmediacartel-1.vercel.app.
+- **Domain (confirm with client)**: `chalmersmediacartel.com` has no DNS. Decide which domain the site should use and add it in his Vercel project (Settings > Domains). Until then the press kit and credential applications have no real URL to point to.
 
 ## Needed from client
 
